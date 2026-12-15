@@ -40,7 +40,7 @@ Developed at the University of Connecticut as part of BADM 3301 – Business Mod
 | Apple (AAPL) | Cigna (CI) | General Electric (GE) |
 | Broadcom (AVGO) | Johnson & Johnson (JNJ) | RTX Corporation (RTX) |
 
-## My Role — Quantitative Analyst
+## My Role - Quantitative Analyst
 
 My primary responsibility was developing the baseline portfolio optimization model and evaluating the relationship between portfolio risk and expected return.
 
