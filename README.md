@@ -1,4 +1,3 @@
-# equity-portfolio-optimization
 # Strategic Equity Portfolio Optimization
 
 ### Modern Portfolio Theory | Quantitative Finance | Python
